@@ -1,4 +1,8 @@
-import { TouchableOpacity, ActivityIndicator, StyleSheet, Text } from "react-native-web";
+import { 
+  TouchableOpacity,
+    ActivityIndicator,
+    StyleSheet,
+      Text } from "react-native";
 import { COLORS, SPACING, FONT_SIZE } from "../../constants/theme";
 
 const Button = ({
@@ -16,13 +20,13 @@ const Button = ({
     return (
         <TouchableOpacity 
         style= {[
-            StyleSheetList.button,
-            isSecondary ? styles.secondary : styles.primary,
-            loading && styles.buttonDisable,
+            styles.button,
+            isSecondary ? styles.buttonSecondary : styles.buttonPrimary,
+            loading && styles.buttonDisabled ,
             style
         ]}
         onPress= {onPress}
-        disable={loading}
+        disabled={loading}
         activeOpacity={0.8}
         {...props}
         >
